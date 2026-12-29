@@ -1,0 +1,6 @@
+{
+  "name": "Laplacian Gravity Centrality — Interactive Presentation",
+  "description": "Interactive bilingual (English & Persian) animated academic presentation on Laplacian Gravity Centrality (Zhang, Shuai, & Lü, Information Sciences 2022) with live complex-network simulations, PDF speaker transcript export, and Docker deployment bundle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

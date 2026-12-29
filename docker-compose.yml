@@ -1,0 +1,14 @@
+services:
+  lgc-presentation:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: lgc-academic-presentation
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:80/"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
